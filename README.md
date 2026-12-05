@@ -2,5 +2,5 @@
 
 ## Local data
 
-Keep project data and generated files in `data/`. This folder is ignored by
-Git. Do not commit or publish these files.
+Keep project data and generated files in `data/`, which Git ignores. Project
+reports and data are kept locally and are not published.
